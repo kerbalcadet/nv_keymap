@@ -46,6 +46,11 @@ vim.keymap.set("x", "C", "<Plug>(comment_toggle_linewise_visual)")
 -- line operation
 vim.keymap.set("n", "dl", "dd")
 
+--diffview
+vim.keymap.set("n", "<leader>df", "<cmd>DiffviewFileHistory %<cr>")
+vim.keymap.set("n", "<leader>dF", "<cmd>DiffviewFileHistory<cr>")
+vim.keymap.set("n", "<leader>dc", "<cmd>DiffviewClose<cr>")
+
 -- search / ctrl+d ish
 local search_text = ""
 local offset = 0
